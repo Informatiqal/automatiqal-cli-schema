@@ -1,31 +1,21 @@
 {
     "type": "object",
     "description": "Create new virtual proxy",
-    "required": [
-        "name",
-        "operation",
-        "details"
-    ],
+    "required": ["name", "operation", "details"],
     "properties": {
         "name": {
             "$ref": "#/definitions/TaskName"
         },
         "operation": {
             "type": "string",
-            "enum": [
-                "virtualProxy.create"
-            ]
+            "enum": ["virtualProxy.create"]
         },
         "skip": {
             "type": "boolean"
         },
         "details": {
             "type": "object",
-            "required": [
-                "prefix",
-                "description",
-                "sessionCookieHeaderName"
-            ],
+            "required": ["prefix", "description", "sessionCookieHeaderName"],
             "properties": {
                 "prefix": {
                     "type": "string"
@@ -94,24 +84,14 @@
                 },
                 "sameSiteAttributeHttp": {
                     "type": "string",
-                    "enum": [
-                        "No attribute",
-                        "None",
-                        "Lax",
-                        "Strict"
-                    ]
+                    "enum": ["No attribute", "None", "Lax", "Strict"]
                 },
                 "hasSecureAttributeHttps": {
                     "type": "boolean"
                 },
                 "sameSiteAttributeHttps": {
                     "type": "string",
-                    "enum": [
-                        "No attribute",
-                        "None",
-                        "Lax",
-                        "Strict"
-                    ]
+                    "enum": ["No attribute", "None", "Lax", "Strict"]
                 },
                 "headerAuthenticationHeaderName": {
                     "type": "string"
@@ -217,10 +197,14 @@
                 },
                 "loadBalancingAlgorithm": {
                     "type": "string",
-                    "enum": [
-                        "RoundRobin",
-                        "MemoryAllocation"
-                    ]
+                    "enum": ["RoundRobin", "MemoryAllocation"]
+                },
+                "sessionCookieIsolation": {
+                    "type": "string",
+                    "enum": ["Restricted", "CookieSharing", "CustomPath"]
+                },
+                "sessionCookieCustomPath": {
+                    "type": "string"
                 }
             }
         }

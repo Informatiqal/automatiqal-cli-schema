@@ -9282,6 +9282,17 @@
                                 "RoundRobin",
                                 "MemoryAllocation"
                             ]
+                        },
+                        "sessionCookieIsolation": {
+                            "type": "string",
+                            "enum": [
+                                "Restricted",
+                                "CookieSharing",
+                                "CustomPath"
+                            ]
+                        },
+                        "sessionCookieCustomPath": {
+                            "type": "string"
                         }
                     }
                 },
@@ -9820,6 +9831,17 @@
                                 "MemoryAllocation"
                             ]
                         }
+                    },
+                    "sessionCookieIsolation": {
+                        "type": "string",
+                        "enum": [
+                            "Restricted",
+                            "CookieSharing",
+                            "CustomPath"
+                        ]
+                    },
+                    "sessionCookieCustomPath": {
+                        "type": "string"
                     }
                 },
                 "description": {
